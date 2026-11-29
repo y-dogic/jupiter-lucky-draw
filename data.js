@@ -9,7 +9,7 @@
    ========================================================= */
 window.LUCKY_DATA = {
 
-  week: "2026-11-24",
+  week: "2026-12-01",
 
   // ---- MEMBERS-START (sync_members.command 會自動改寫呢段) ----
   members: `
@@ -53,17 +53,13 @@ H2 Roy Lam
   // ---- MEMBERS-END ----
 
   guests: `
-David Yip
-Crystal Ma
-James Li
-Nick
-Terry Chan
+Jason
 `,
 
   prizes: [
     // name：獎品名稱（短啲）　note：補充（可留空）　giver：送出者　photo：相片路徑
-    { name: "45分鐘免費法律諮詢", note: "或 英語能力諮詢 · 共 2 份", giver: "Andrew Lau", photo: "photos/Andrew Prize.jpg" },
-    { name: "招財水晶樹", note: "共 2 份", giver: "Peggy Leung", photo: "photos/Peggy Prize.jpg" },
+    { name: "紅酒 1 支", note: "", giver: "Sharon Ng", photo: "photos/Sharon Prize.jpg" },
+    { name: "代客化寶 衣包 1 個", note: "價值 $300 · 共 2 份", giver: "Oscar Chung", photo: "photos/Oscar Prize.jpg" },
   ],
 
 };
