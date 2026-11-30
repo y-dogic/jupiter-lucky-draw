@@ -53,7 +53,8 @@ H2 Roy Lam
   // ---- MEMBERS-END ----
 
   guests: `
-Jason
+Mandy Luk
+Moses Chan
 `,
 
   prizes: [
