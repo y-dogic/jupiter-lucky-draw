@@ -9,7 +9,7 @@
    ========================================================= */
 window.LUCKY_DATA = {
 
-  week: "2026-12-01",
+  week: "2026-12-08",
 
   // ---- MEMBERS-START (sync_members.command 會自動改寫呢段) ----
   members: `
@@ -53,14 +53,20 @@ H2 Roy Lam
   // ---- MEMBERS-END ----
 
   guests: `
-Mandy Luk
-Moses Chan
+Eric Cheng
+Charmaine Cheung
+Fanny Lam
+Ivan Tong
+Yo Tsui
+Laura Lau
+Jessie Kwan
 `,
 
   prizes: [
     // name：獎品名稱（短啲）　note：補充（可留空）　giver：送出者　photo：相片路徑
-    { name: "紅酒 1 支", note: "", giver: "Sharon Ng", photo: "photos/Sharon Prize.jpg" },
-    { name: "代客化寶 衣包 1 個", note: "價值 $300 · 共 2 份", giver: "Oscar Chung", photo: "photos/Oscar Prize.jpg" },
+    { name: "Sheer Glow BB Cream", note: "Annie 代理 · 共 2 份", giver: "Angie Cheung", photo: "photos/Angie Prize 1.jpg" },
+    { name: "頂級大紅袍茶包", note: "共 3 份", giver: "Angie Cheung", photo: "photos/Angie Prize 2.jpg" },
+    { name: "早餐券 1 張", note: "", giver: "Kinson Ng", photo: "photos/Kinson Prize.jpg" },
   ],
 
 };
