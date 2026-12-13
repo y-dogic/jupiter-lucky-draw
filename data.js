@@ -9,7 +9,7 @@
    ========================================================= */
 window.LUCKY_DATA = {
 
-  week: "2026-12-08",
+  week: "2026-12-15",
 
   // ---- MEMBERS-START (sync_members.command 會自動改寫呢段) ----
   members: `
@@ -53,20 +53,25 @@ H2 Roy Lam
   // ---- MEMBERS-END ----
 
   guests: `
-Eric Cheng
-Charmaine Cheung
-Fanny Lam
+Ms Lee
+Eliza
+Andrew Hui
+Ron
+Yo
+Ming
+William Chan
 Ivan Tong
-Yo Tsui
-Laura Lau
-Jessie Kwan
+Constance Kwok
+Lawrence Tsang
+Erica Ip
+Helvy
+Felix
 `,
 
   prizes: [
     // name：獎品名稱（短啲）　note：補充（可留空）　giver：送出者　photo：相片路徑
-    { name: "Sheer Glow BB Cream", note: "Annie 代理 · 共 2 份", giver: "Angie Cheung", photo: "photos/Angie Prize 1.jpg" },
-    { name: "頂級大紅袍茶包", note: "共 3 份", giver: "Angie Cheung", photo: "photos/Angie Prize 2.jpg" },
-    { name: "早餐券 1 張", note: "", giver: "Kinson Ng", photo: "photos/Kinson Prize.jpg" },
+    { name: "蘭貴人茶包", note: "人參烏龍 · 10 包裝 · 共 2 份", giver: "Kiana Ho", photo: "photos/Kiana Prize.jpg" },
+    { name: "名牌唇膏", note: "TOM FORD / BURBERRY · 共 2 份", giver: "Mandy Man", photo: "photos/Mandy Prize.jpg" },
   ],
 
 };
