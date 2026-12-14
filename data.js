@@ -60,12 +60,12 @@ Ron
 Yo
 Ming
 William Chan
-Ivan Tong
 Constance Kwok
 Lawrence Tsang
 Erica Ip
 Helvy
 Felix
+Jeff
 `,
 
   prizes: [
