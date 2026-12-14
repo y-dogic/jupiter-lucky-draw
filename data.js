@@ -30,6 +30,7 @@ B4 Terry Leung
 B5 Tiger Wong
 B6 Wing Chu
 B7 Carol Ng
+B8 Dr. Joseph Chan
 C1 Annie Yuen
 C2 Anthony Chan
 C4 Oscar Chung
@@ -39,7 +40,6 @@ D3 Samson Luk
 E1 Charmaigne Wong
 E2 Sharon Ng
 E3 Mandy Man
-F1 Chloe Tang
 F2 Andrew Lau
 G1 Ivan Yam
 G2 Kiana Ho
