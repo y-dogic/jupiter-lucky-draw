@@ -9,7 +9,7 @@
    ========================================================= */
 window.LUCKY_DATA = {
 
-  week: "2026-12-15",
+  week: "2026-12-29",
 
   // ---- MEMBERS-START (sync_members.command 會自動改寫呢段) ----
   members: `
@@ -53,27 +53,14 @@ H2 Roy Lam
   // ---- MEMBERS-END ----
 
   guests: `
-Ms Lee
-Eliza
-Andrew Hui
-Ron
-Yo
-Ming
-William Chan
-Constance Kwok
-Lawrence Tsang
-Erica Ip
-Helvy
-Felix
-Jeff
 `,
 
   prizes: [
     // name：獎品名稱（短啲）　note：補充（可留空）　giver：送出者　photo：相片路徑
-    { name: "蘭貴人茶包", note: "人參烏龍 · 第 1 包（共 2 包）", giver: "Kiana Ho", photo: "photos/Kiana Prize.jpg" },
-    { name: "蘭貴人茶包", note: "人參烏龍 · 第 2 包（共 2 包）", giver: "Kiana Ho", photo: "photos/Kiana Prize.jpg" },
-    { name: "名牌唇膏", note: "TOM FORD / BURBERRY · 第 1 份（共 2 份）", giver: "Mandy Man", photo: "photos/Mandy Prize.jpg" },
-    { name: "名牌唇膏", note: "TOM FORD / BURBERRY · 第 2 份（共 2 份）", giver: "Mandy Man", photo: "photos/Mandy Prize.jpg" },
+    { name: "清潔劑", note: "第 1 支（共 2 支）", giver: "Jacky Tang", photo: "photos/Jacky Prize.jpg" },
+    { name: "清潔劑", note: "第 2 支（共 2 支）", giver: "Jacky Tang", photo: "photos/Jacky Prize.jpg" },
+    { name: "成人髗骶治療一次", note: "60 分鐘 · 價值 $1,000 · 第 1 份（共 2 份）", giver: "Charmaigne Wong", photo: "photos/Charmaigne Prize.jpg" },
+    { name: "成人髗骶治療一次", note: "60 分鐘 · 價值 $1,000 · 第 2 份（共 2 份）", giver: "Charmaigne Wong", photo: "photos/Charmaigne Prize.jpg" },
   ],
 
 };
