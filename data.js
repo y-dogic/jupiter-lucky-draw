@@ -53,14 +53,22 @@ H2 Roy Lam
   // ---- MEMBERS-END ----
 
   guests: `
+Ki Tse
+Shirla Wong
+Susy Kwan
+Kary Ho
+Essere Li
+Mickey Fung
+Ashley Lam
+Alice Chung
 `,
 
   prizes: [
     // name：獎品名稱（短啲）　note：補充（可留空）　giver：送出者　photo：相片路徑
     { name: "清潔劑", note: "第 1 支（共 2 支）", giver: "Jacky Tang", photo: "photos/Jacky Prize.jpg" },
     { name: "清潔劑", note: "第 2 支（共 2 支）", giver: "Jacky Tang", photo: "photos/Jacky Prize.jpg" },
-    { name: "成人髗骶治療一次", note: "60 分鐘 · 價值 $1,000 · 第 1 份（共 2 份）", giver: "Charmaigne Wong", photo: "photos/Charmaigne Prize.jpg" },
-    { name: "成人髗骶治療一次", note: "60 分鐘 · 價值 $1,000 · 第 2 份（共 2 份）", giver: "Charmaigne Wong", photo: "photos/Charmaigne Prize.jpg" },
+    { name: "成人顱骶治療一次", note: "60 分鐘 · 價值 $1,000 · 第 1 份（共 2 份）", giver: "Charmaigne Wong", photo: "photos/Charmaigne Prize.jpg" },
+    { name: "成人顱骶治療一次", note: "60 分鐘 · 價值 $1,000 · 第 2 份（共 2 份）", giver: "Charmaigne Wong", photo: "photos/Charmaigne Prize.jpg" },
   ],
 
 };
